@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" ><!-- style="background-color: #333;" -->
+<head>
+    <meta charset="UTF-8" />
+    <title>Learn JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+
+<!-- <body  >style="height: 500px" -->
+<body>
+
+
+
+    <div class="container">
+
+
+        <!-- Start Intro Game -->
+        <div class="game-intro">
+            <p>A tiny memory puzzle</p>
+            <h2>Flip, remember, <span>repeat.</span></h2>
+            <div class="howPlay">
+                <span>How To Play</span>
+                <i class="fa-solid fa-chevron-up togglePlay"></i>
+            </div>
+
+            <div class="instruct-box">
+
+                
+                <div class="about">
+                    <h3>About</h3>
+                    <p class="info">
+                        Memory Blocks is a small browser game about paying attention. 
+                        no timer pressure unless you want one. 
+                        Pick a grid size, flip a pair, and see how many moves it takes to clear the board.
+                    </p>
+                </div>
+
+                <div class="guideline">
+                    <h3>How To Play</h3>
+                        <ol>
+                            <li>Tap any block to reveal the shape underneath.</li>
+                            <li>Tap a second block — if the shapes match, both stay open.</li>
+                            <li>If they don't match, they flip back. Remember where they were.</li>
+                            <li>Clear every pair to win. Fewer moves and less time is better.</li>
+                        </ol>
+                </div>
+
+            </div>
+
+        </div>
+        <!-- End Intro Game -->
+
+
+
+
+
+
+
+
+        <!-- Start Main Game -->
+        <div class="mainGame">
+
+
+            <div class="gameInfo spaceBetween">
+                <!-- Start Game Stat -->
+                <div class="gameStat spaceBetween">
+
+                    <div class="move">
+                        <p class="statLabel">Moves</p>
+                        <p class="statValue">0</p>
+                    </div>
+
+                    <div class="match">
+                        <p class="statLabel">Matches</p>
+                        <p class="statValue"></p>
+                    </div>  
+
+                    
+                    <div class="time">
+                        <p class="statLabel">TIME</p>
+                        <p class="statValue">0:00</p>
+                    </div>
+
+                    <div class="highScore">
+                        <p class="statLabel">highScore</p>
+                        <p class="statValue">
+                            <span class="highValue">0</span> 
+                            <span class="highMove">Moves</span>
+                        </p>
+                    </div>
+
+
+
+
+                </div>
+                <!-- End Game Stat -->
+
+
+
+
+                <!-- Start Game Level -->
+                <div class="gameLvl">
+                    <p class="statLabel">Select  size</p>
+                    <select name="" id="difficulty" class="btn">
+                        <option value="16">16 Pairs</option>
+                        <option value="20">20 Pairs</option>
+                        <option value="30">30 Pairs</option>
+                    </select>
+                </div>
+                <!-- End Game Level -->
+
+            </div>
+    <!-- End New Game Info -->
+
+
+
+
+
+
+
+
+
+    <!-- Start New Game Button -->
+            <div class="newGame btn spaceBetween">
+                <i class="fa-solid fa-redo"></i>
+                <span>New game</span>
+            </div>
+    <!-- End New Game Button -->
+
+
+
+
+
+
+
+        <!-- Start New Game Blocks -->
+            <div class="gameBlock-container">
+
+
+            </div>
+        <!-- End New Game Blocks -->
+
+
+
+
+
+
+        <!-- Start Game End  Blocks -->
+            <div class="gameEnd hidden">
+                <p>Solved!</p>
+                <div></div>
+            </div>
+        <!-- End Game End  Blocks -->
+
+
+
+
+
+        
+        </div>
+        <!-- End Main Game -->
+
+
+
+
+        <footer>
+            <h4>made with <i class="fa-regular fa-heart"></i> by Youssef Hegab </h4>
+        </footer>
+        
+    </div>
+
+
+
+
+    <script src="test.js"></script>
+    <!-- <script src="main.js"></script> -->
+</body>
+</html>
+
+

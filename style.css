@@ -1,0 +1,346 @@
+:root{
+    --ink:#171326;
+    --ink-soft:#231d3a;
+    --cream:#F5F1E8;
+    --amber:#F2A65A;
+    --coral:#F0684F;
+    --mint:#6FC7A2;
+    --sky:#6FA7E0;
+    --violet:#9A8CF0;
+    --bord: rgba(245,241,232,0.12);
+    --speed:0.5;
+    --fontMono: 'Space Mono', monospace;
+    --fontFra: 'Fraunces', serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+/*
+    font-family:'Fraunces', serif;
+    font-family:'Fraunces', serif; 
+*/
+/* -------------------------------------------------------------- */
+body{
+    height:1150px ;
+
+    color: var(--cream);
+    background-color: var(--ink);
+}
+.spaceBetween {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.allCenter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    margin: 0 auto;
+    height: 1150px;
+    max-width: 900px;
+}
+.btn {
+    font-size: 14px;
+    cursor: pointer;
+    padding: 7px 10px;
+    border-radius: 5px;
+    color: var(--cream);
+    transition: var(--speed);
+    font-family: var(--fontMono);
+    border: 1px solid var(--bord);
+    background-color: transparent;
+}
+.btn:hover{
+    border-color: rgba(245, 241, 232, 0.35);
+}
+/* Start game-intro */
+.game-intro {
+    padding: 40px 0;
+}
+.game-intro > p{
+    text-align: center;
+    color: var(--amber);
+    font-size: 10px;
+    margin-bottom: 15px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-family:var(--fontMono);
+}
+.game-intro > h2 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    font-style: italic;
+    color: var(--cream);
+    text-transform: capitalize;
+    font-family:'Fraunces', serif; 
+}
+.game-intro > h2 span{
+    color: var(--coral);    
+}
+
+/* Start How to Play */
+.game-intro .howPlay {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    width: 120px;
+    font-size: 12px;
+    cursor: pointer;
+    margin: 30px auto;
+    padding: 8px 10px;
+    text-align: center;
+    border-radius: 13px;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--bord);
+    font-family:var(--fontMono);
+    transition: var(--speed);
+}
+.game-intro .howPlay span {flex: 1;}
+.game-intro .howPlay i {font-size: 6px;}
+.game-intro .howPlay:hover{
+    color: var(--amber);
+    border-color: rgb(245 241 232 / 35%);
+}
+.game-intro .instruct-box {
+    display: flex;
+    gap: 20px;
+    min-height: 250px;
+
+    justify-content: space-between;
+}
+.game-intro .instruct-box  > div {
+    padding: 20px;
+    border-radius: 15px;
+    width: calc(100% - 10px);
+    border: 1px solid var(--bord);
+    background-color: var(--ink-soft);
+}
+.game-intro .instruct-box div > h3{
+    font-size: 11px;
+    color: var(--mint);
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-family: var(--fontMono);
+}
+.game-intro .instruct-box .guideline ol {
+    list-style: decimal;
+    padding-left: 15px;
+}
+.game-intro .instruct-box .about p ,
+.game-intro .instruct-box .guideline  ol li {
+    font-size: 13px;
+    line-height: 1.75;
+    font-family: var(--fontMono);
+    color: rgba(245, 241, 232, 0.75);
+}
+.game-intro .instruct-box .guideline  ol li:not(:last-of-type) {
+    margin-bottom: 10px;
+}
+.game-intro .instruct-box .guideline  ol li::marker {
+    color: var(--amber);
+    font-family: var(--fontFra);    
+}
+/* End  How to Play */
+/* End game-intro */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Start Main Game */
+.mainGame {
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 550px;
+    min-height: 450px;
+    border-radius: 13px;
+    border: 1px solid var(--bord);
+    background-color: var(--ink-soft);
+    box-shadow: 0px 0px 7px 0px #9a8cf066;
+}
+
+/* start game Info */
+/* Start Game Stat */
+
+.mainGame .gameInfo .gameStat{width: 65%;}
+.mainGame .gameInfo .gameStat > div .statLabel {
+    display: flex;
+    font-size: 10px;
+    margin-bottom: 5px;
+    align-items: center;
+    letter-spacing: 1.2px;
+    justify-content: center;
+    text-transform: uppercase;
+    color: rgba(245, 241, 232, 0.5);
+}
+.mainGame .gameInfo .gameStat > div .statValue {
+    margin: 0;
+    display: flex;
+    font-size: 22px;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--fontMono);
+}
+.mainGame .gameInfo .gameStat .time .statValue {color: var(--mint);}
+
+.mainGame .gameInfo .gameStat > div .statValue span { color: var(--amber);}
+.mainGame .gameInfo .gameStat > div .statValue .highValue {margin-right: 5px;}
+.mainGame .gameInfo .gameStat > div .statValue .highMove {font-size: 15px;}
+
+/* End Game Stat */
+
+
+/* Start Difficulty */
+.mainGame .gameLvl  .statLabel {
+    display: flex;
+    font-size: 10px;
+    margin-bottom: 2px;
+    align-items: center;
+    letter-spacing: 1.2px;
+    justify-content: center;
+    text-transform: uppercase;
+    color: rgba(245, 241, 232, 0.5);
+}
+.mainGame .gameLvl #difficulty {width: 130px;}
+
+.mainGame .gameLvl #difficulty option {background-color: var(--ink-soft);}
+/* End Difficulty */
+
+/* End game Info */
+
+
+/* Start New Game  */
+.newGame {
+    width: 95px;
+    margin: 20px 0;
+    gap: 5px;
+}
+.newGame i { font-size: 10px;}
+.newGame span { font-size: 13px;}
+/* End New Game  */
+
+
+
+
+
+
+
+
+
+
+/* Start gameBlock-container */
+.gameBlock-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+
+}
+.gameBlock-container.noClicking{
+    pointer-events: none;
+}
+
+.gameBlock-container .box {
+    height: 63px;
+    font-size: 41px;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 5px;
+    border: 1px solid var(--bord);
+    transition:var(--speed);
+}
+.gameBlock-container .box.finished{
+    /* opacity: 0; */
+    pointer-events: none;
+}
+
+.gameBlock-container .box:hover{
+    border-color: rgba(245, 241, 232, 0.35);
+}
+.gameBlock-container .box i{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    justify-content: center;
+    align-items: center;
+    transition: var(--speed);
+}
+.gameBlock-container .box i.flipped{opacity: 1;}
+.gameBlock-container .box i.matched{ 
+    opacity: 1;
+    color: var(--amber);
+    pointer-events: none;
+    user-select: none;
+    transition: var(--speed);
+}
+
+/* End gameBlock-container */
+
+
+
+
+/* Start Game End */
+.gameEnd {
+    margin: 20px 0 10px;
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid var(--bord);
+}
+.gameEnd p {    font-size: 25px;}
+.gameEnd div{
+    margin-top: 7px;
+    color: var(--mint);
+    font-family: var(--fontMono);
+}
+.hidden {display: none !important;}
+/* Start Game End */
+
+/* End Main Game */
+
+
+
+
+
+
+
+
+
+
+
+
+/* Start Footer  */
+footer {
+    margin: 30px auto;
+    text-align: center;
+}
+footer h4{
+    text-transform: capitalize;
+    font-style:italic ;
+    opacity: 0.8;
+    font-size: 13px;
+    color: var(--mint);
+    font-family: var(--fontMono);
+}
+
+/* End Footer  */
+
+
+
+
